@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  reporting:
+    container_name: evidently-report
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8082:8082"
+    volumes:
+      - C:/Users/siham/OneDrive/Bureau/Projet_Mlops/DATASET:/DATASET
+      - ../artifacts:/app/artifacts
+      - ../reporting:/app/reporting
+    restart: always

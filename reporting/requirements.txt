@@ -1,0 +1,7 @@
+evidently
+pandas
+numpy
+torch
+fastapi
+uvicorn
+tqdm
